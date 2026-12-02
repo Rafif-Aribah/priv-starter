@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_profile">Profile</string>
+    <string name="detail_title">Detail</string>
+    <string name="detail_not_found">Postingan tidak ditemukan.</string>
+    <string name="back">Kembali</string>
+    <string name="retry">Coba lagi</string>
+    <string name="error_generic">Terjadi kesalahan.</string>
+    <string name="error_network">Tidak ada koneksi. Periksa internet Anda.</string>
+    <string name="settings_about">Aplikasi Starter v1.0</string>
+</resources>
